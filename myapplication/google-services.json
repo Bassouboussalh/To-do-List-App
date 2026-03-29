@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39518260368",
+    "project_id": "to-dolist-2f80a",
+    "storage_bucket": "to-dolist-2f80a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39518260368:android:795fa6dd465fcd8e92dc15",
+        "android_client_info": {
+          "package_name": "com.boussalh.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHOWaXumwPYg5rHjC9NBcO_Ib2CHOxI0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
